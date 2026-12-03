@@ -4,3 +4,4 @@ numpy>=1.21
 pandas>=1.5
 matplotlib>=3.5
 jupyter
+ipykernel
