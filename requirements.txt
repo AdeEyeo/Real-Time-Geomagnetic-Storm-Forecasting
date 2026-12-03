@@ -1,0 +1,6 @@
+# Libraries for omni_hourly_eda_2000_2025.ipynb
+# Install with:  pip install -r requirements.txt
+numpy>=1.21
+pandas>=1.5
+matplotlib>=3.5
+jupyter
