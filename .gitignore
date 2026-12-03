@@ -1,0 +1,9 @@
+# environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# outputs
+omni_data/
+omni_hourly_2000_2025_clean.csv
